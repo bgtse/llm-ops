@@ -8,3 +8,4 @@ llama.cpp
 !.env.server.example
 !.env.bench.example
 *.deb*
+models
