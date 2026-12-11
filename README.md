@@ -1,3 +1,9 @@
+> **Deprecated (2026-12-11).** This repository is no longer maintained. Building, running and controlling
+> llama.cpp on a Proxmox LXC, and the NVIDIA driver setup for Proxmox and LXC, moved into the `pve-llm` skill of the
+> crefox-workspace repository (`.claude/skills/pve-llm/`: `nvidia/`, `llama/`, `bench/`). Claude Code and opencode
+> against the server: `bin/sllm` and `docs/SELF-HOSTED-LLM.md` in the same repository.
+> The Windows (PowerShell) launchers and the 12 GB card notes below stay here as history only.
+
 # LLM Operations
 
 - Support NVIDIA drivers for PVE + LXC
